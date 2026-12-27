@@ -49,7 +49,7 @@ function wake_model(callable $waiting): void {
     $log = ROOT . '/storage/model.log'; $pid = 0; $lock = fopen(ROOT . '/storage/model.lock', 'c');
     if ($code === 0 && $lock && flock($lock, LOCK_EX | LOCK_NB)) { // only one review starts it, any others just wait
         if ($why = model_missing()) throw new RuntimeException($why);
-        exec('unset DYLD_LIBRARY_PATH LD_LIBRARY_PATH; nohup bash ' . escapeshellarg(ROOT . '/models/start.sh') . ' > ' . escapeshellarg($log) . ' 2>&1 < /dev/null & echo $!', $o); $pid = (int)($o[0] ?? 0);
+        $pid = background('bash ' . escapeshellarg(ROOT . '/models/start.sh') . ' ' . (int)parse_url(LOCAL_URL, PHP_URL_PORT), '> ' . escapeshellarg($log));
     }
     try {
         for ($until = time() + 600; time() < $until;) {
@@ -69,7 +69,7 @@ function local_parts(array $parts): array {
         if ($p['inlineData']['mimeType'] !== 'video/mp4') {
             $im = imagescale(imagecreatefromstring($data), 768); ob_start(); imagejpeg($im, null, 85); $out[] = $img(ob_get_clean()); continue;
         }
-        $dir = sys_get_temp_dir() . '/cc_' . bin2hex(random_bytes(8)); mkdir($dir);
+        $dir = UPLOADS . '/cc_' . bin2hex(random_bytes(8)); mkdir($dir);
         try {
             file_put_contents("$dir/in.mp4", $data);
             ffmpeg('-i ' . escapeshellarg("$dir/in.mp4") . ' -vf "fps=' . LOCAL_FPS . ':round=up,scale=768:-2" -q:v 4 ' . escapeshellarg("$dir/%05d.jpg"));

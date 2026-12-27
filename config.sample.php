@@ -3,7 +3,7 @@
 
 // Which AI watches the matches: 'gemini', or 'local' for a model you run yourself (see models/README.md)
 const AI = 'gemini';
-const LOCAL_URL = 'http://127.0.0.1:8080/v1/chat/completions';
+const LOCAL_URL = 'http://127.0.0.1:8199/v1/chat/completions';
 
 // Gemini (free key from https://aistudio.google.com/apikey)
 const GEMINI_KEY   = '';

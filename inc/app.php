@@ -6,13 +6,14 @@ date_default_timezone_set('Europe/London');
 define('ROOT', dirname(__DIR__));
 define('STORE', ROOT . '/storage/reviews');
 define('UPLOADS', ROOT . '/storage/uploads');
+putenv('TMPDIR=' . UPLOADS); // XAMPP on a Mac can't write to the usual temp folder, so everything uses ours
 define('MODEL_DIR', PHP_OS_FAMILY === 'Darwin' ? 'models/local' : 'models/live'); // your Mac and the server use different models
 
 const SCHEMA = 3;
 defined('LIVE_SECONDS') || define('LIVE_SECONDS', 60); // length of each piece of a live stream sent to Gemini
 defined('SETUP_KEY') || define('SETUP_KEY', '');       // opens setup.php on a live site
 defined('AI') || define('AI', 'gemini');               // gemini or local
-defined('LOCAL_URL') || define('LOCAL_URL', 'http://127.0.0.1:8080/v1/chat/completions');
+defined('LOCAL_URL') || define('LOCAL_URL', 'http://127.0.0.1:8199/v1/chat/completions');
 defined('LOCAL_FPS') || define('LOCAL_FPS', 1);        // stills a second your own model looks at
 defined('LIVE_HOURS') || define('LIVE_HOURS', 6);      // a live session stops itself after this
 
@@ -60,7 +61,7 @@ function model_status(): int { // 200 ready, 503 still loading, 0 not running
     curl_exec($ch); return curl_getinfo($ch, CURLINFO_RESPONSE_CODE);
 }
 function model_missing(): string { // what stops the site starting the model itself, or '' if nothing does
-    if (!preg_match('~^http://(127\.0\.0\.1|localhost):8080/~', LOCAL_URL)) return "Your AI model isn't answering at " . LOCAL_URL . '. Start it there.';
+    if (!preg_match('~^http://(127\.0\.0\.1|localhost):\d+/~', LOCAL_URL)) return "Your AI model isn't answering at " . LOCAL_URL . '. Start it there.';
     if (!function_exists('exec')) return "This hosting blocks PHP's exec, so it can't run a model.";
     if (!tool('llama-server')) return 'llama.cpp is missing. ' . (PHP_OS_FAMILY === 'Darwin' ? 'Run this in Terminal: brew install llama.cpp' : 'Install it on the server: github.com/ggml-org/llama.cpp');
     $f = array_map('basename', glob(ROOT . '/' . MODEL_DIR . '/*.gguf') ?: []); $eyes = count(array_filter($f, fn($x) => str_starts_with($x, 'mmproj')));
@@ -146,8 +147,10 @@ function php_cli(): string {
     return 'php';
 }
 function start_worker(int $id, string $script = 'worker.php'): void {
-    $log = escapeshellarg(ROOT . '/storage/worker.log');
-    exec('nohup ' . escapeshellarg(php_cli()) . ' ' . escapeshellarg(ROOT . '/' . $script) . " $id >> $log 2>&1 &");
+    background(escapeshellarg(php_cli()) . ' ' . escapeshellarg(ROOT . '/' . $script) . " $id", '>> ' . escapeshellarg(ROOT . '/storage/worker.log'));
+}
+function background(string $cmd, string $to): int { // keeps going after the page closes. Not nohup: it fails under XAMPP on a Mac
+    exec("(trap '' HUP; exec $cmd) $to 2>&1 < /dev/null & echo $!", $o); return (int)($o[0] ?? 0);
 }
 function delete_dir(string $d): void {
     foreach (glob("$d/*") ?: [] as $f) is_dir($f) ? delete_dir($f) : @unlink($f);

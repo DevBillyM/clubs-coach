@@ -47,10 +47,11 @@ $test = '';
 if (isset($_POST['test']) && $can && tool('ffmpeg') && ai_ready()) {
     require __DIR__ . '/inc/ai.php';
     try { // a 3 second made-up clip, just to prove the AI answers and can see
-        $f = tempnam(sys_get_temp_dir(), 'cc') . '.mp4'; ffmpeg('-f lavfi -i testsrc=size=640x360:rate=4 -t 3 -c:v libx264 -pix_fmt yuv420p ' . escapeshellarg($f));
+        $f = UPLOADS . '/test_' . bin2hex(random_bytes(8)) . '.mp4'; ffmpeg('-f lavfi -i testsrc=size=640x360:rate=4 -t 3 -c:v libx264 -pix_fmt yuv420p ' . escapeshellarg($f));
         $a = ask_ai([['inlineData' => ['mimeType' => 'video/mp4', 'data' => base64_encode(file_get_contents($f))], 'videoMetadata' => ['fps' => SCAN_FPS]], ['text' => 'Return JSON only: {"seen": true if you received a video, "what": max 8 words on what it shows}']], fn($s) => sleep(min(5, $s)));
-        @unlink($f); $test = !empty($a['seen']) ? 'It works. It saw: ' . ($a['what'] ?? 'the clip') : 'It answered but said it got no video.';
+        $test = !empty($a['seen']) ? 'It works. It saw: ' . ($a['what'] ?? 'the clip') : 'It answered but said it got no video.';
     } catch (Throwable $e) { $test = 'It failed. ' . $e->getMessage(); }
+    @unlink($f);
 }
 page_top('Setup'); ?>
 <main class="container narrow py-5"><h1>Setup</h1><p class="lead">Everything marked Needed has to be ready before a review can run.</p>

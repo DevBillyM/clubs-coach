@@ -17,6 +17,6 @@ The site starts the model itself when a review needs it, on your Mac and on the 
 
 To stop it: `pkill llama-server`. To go back to Gemini, set it to `'gemini'`.
 
-**Site and model on different servers:** run `bash models/start.sh` on the graphics card server, then on the site's server run `ssh -N -L 8080:127.0.0.1:8080 user@gpu-server`. Nothing is open to the internet and no settings change.
+**Site and model on different servers:** run `bash models/start.sh` on the graphics card server, then on the site's server run `ssh -N -L 8199:127.0.0.1:8199 user@gpu-server`. Nothing is open to the internet and no settings change.
 
 Your own model looks at 1 still a second, where Gemini gets 4 frames. Raise it with `const LOCAL_FPS = 2;` in `config.php`, but it's slower and needs a bigger `-c` in `start.sh`.
