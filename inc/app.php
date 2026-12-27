@@ -54,6 +54,17 @@ const METRICS = [
 ];
 
 function ai_ready(): bool { return AI === 'local' || GEMINI_KEY !== ''; }
+function model_status(): int { // 200 ready, 503 still loading, 0 not running
+    $ch = curl_init(preg_replace('~/v1/.*$~', '/health', LOCAL_URL)); curl_setopt_array($ch, [CURLOPT_RETURNTRANSFER => true, CURLOPT_TIMEOUT => 5]);
+    curl_exec($ch); return curl_getinfo($ch, CURLINFO_RESPONSE_CODE);
+}
+function model_missing(): string { // what stops the site starting the model itself, or '' if nothing does
+    if (!preg_match('~^http://(127\.0\.0\.1|localhost):8080/~', LOCAL_URL)) return "Your AI model isn't answering at " . LOCAL_URL . '. Start it there.';
+    if (!function_exists('exec')) return "This hosting blocks PHP's exec, so it can't run a model.";
+    if (!tool('llama-server')) return 'llama.cpp is missing. ' . (PHP_OS_FAMILY === 'Darwin' ? 'Run this in Terminal: brew install llama.cpp' : 'Install it on the server: github.com/ggml-org/llama.cpp');
+    $f = array_map('basename', glob(ROOT . '/models/*.gguf') ?: []); $eyes = count(array_filter($f, fn($x) => str_starts_with($x, 'mmproj')));
+    return $eyes === 1 && count($f) === 2 ? '' : 'Put exactly two files in ' . ROOT . '/models: the model .gguf and its mmproj .gguf. There are ' . count($f) . ' now.';
+}
 function db(): PDO {
     static $pdo;
     if ($pdo) return $pdo;

@@ -1,5 +1,6 @@
 #!/bin/bash
-# Starts your own AI model for Clubs Coach. Only this computer can reach it. Stop it with Ctrl+C.
+# The site runs this by itself when a review needs the model. Only this computer can reach it.
+PATH=/opt/homebrew/bin:/usr/local/bin:$PATH
 cd "$(dirname "$0")" || exit 1
 command -v llama-server >/dev/null || { echo "llama.cpp is missing. On a Mac: brew install llama.cpp"; exit 1; }
 model=""; eyes=""
@@ -12,4 +13,4 @@ for f in *.gguf; do
 done
 [ -n "$model" ] && [ -n "$eyes" ] || { echo "Put the model .gguf and its mmproj .gguf in $(pwd)"; exit 1; }
 echo "Starting $model"
-exec llama-server -m "$model" --mmproj "$eyes" --host 127.0.0.1 --port 8080 -c 40960 -np 1 -ngl 99
+exec llama-server -m "$model" --mmproj "$eyes" --host 127.0.0.1 --port 8080 -c 40960 -np 1 -ngl 99 --sleep-idle-seconds 600

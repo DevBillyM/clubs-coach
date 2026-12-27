@@ -19,8 +19,9 @@ function read_json(string $text): ?array {
     return is_array($d) ? tidy($d) : null;
 }
 
-// Your own model, run with models/start.sh. It reads pictures, so video goes in as one still a second with the time on each.
+// Your own model. It reads pictures, so video goes in as one still a second with the time on each.
 function local_model(array $parts, callable $waiting, float $temp): array {
+    wake_model($waiting);
     $body = ['messages' => [['role' => 'system', 'content' => COACH], ['role' => 'user', 'content' => local_parts($parts)]],
         'temperature' => $temp, 'max_tokens' => 8000, 'response_format' => ['type' => 'json_object'], 'chat_template_kwargs' => ['enable_thinking' => false]];
     $last = ''; $beat = time();
@@ -30,7 +31,7 @@ function local_model(array $parts, callable $waiting, float $temp): array {
             CURLOPT_HTTPHEADER => ['Content-Type: application/json'], CURLOPT_POSTFIELDS => json_encode($body, JSON_INVALID_UTF8_SUBSTITUTE), CURLOPT_NOPROGRESS => false,
             CURLOPT_XFERINFOFUNCTION => function () use (&$beat, $waiting) { if (time() - $beat >= 30) { $waiting(1); $beat = time(); } return 0; }]); // slow models still show as alive
         $raw = curl_exec($ch); $code = curl_getinfo($ch, CURLINFO_RESPONSE_CODE);
-        if ($raw === false && curl_errno($ch) === CURLE_COULDNT_CONNECT) throw new RuntimeException("Your AI model isn't running. Start it with models/start.sh, then press Carry on.");
+        if ($raw === false && curl_errno($ch) === CURLE_COULDNT_CONNECT) throw new RuntimeException("Your AI model stopped. Press Carry on to start it again.");
         $res = json_decode((string)$raw, true);
         if ($code === 200) {
             if ($d = read_json($res['choices'][0]['message']['content'] ?? '')) return $d;
@@ -41,6 +42,24 @@ function local_model(array $parts, callable $waiting, float $temp): array {
         $waiting(10); // 503 while the model is still loading
     }
     throw new RuntimeException("Your AI model didn't answer properly after 3 goes. Last message: $last");
+}
+// Starts the model if it isn't running, and waits until it has loaded.
+function wake_model(callable $waiting): void {
+    $code = model_status(); if ($code === 200) return;
+    $log = ROOT . '/storage/model.log'; $pid = 0; $lock = fopen(ROOT . '/storage/model.lock', 'c');
+    if ($code === 0 && $lock && flock($lock, LOCK_EX | LOCK_NB)) { // only one review starts it, any others just wait
+        if ($why = model_missing()) throw new RuntimeException($why);
+        exec('unset DYLD_LIBRARY_PATH LD_LIBRARY_PATH; nohup bash ' . escapeshellarg(ROOT . '/models/start.sh') . ' > ' . escapeshellarg($log) . ' 2>&1 < /dev/null & echo $!', $o); $pid = (int)($o[0] ?? 0);
+    }
+    try {
+        for ($until = time() + 600; time() < $until;) {
+            $waiting(3); $code = model_status();
+            if ($code === 200) return;
+            if ($code !== 0 && $code !== 503) throw new RuntimeException('Something else is using the address in LOCAL_URL, so the AI model can\'t start.');
+            if ($pid) { exec("kill -0 $pid 2>/dev/null", $_, $gone); if ($gone) throw new RuntimeException('Your AI model would not start: ' . mb_substr(trim((string)strrchr("\n" . trim((string)@file_get_contents($log)), "\n")), 0, 250)); }
+        }
+        throw new RuntimeException('Your AI model took over 10 minutes to load. See storage/model.log.');
+    } finally { if ($pid) flock($lock, LOCK_UN); }
 }
 function local_parts(array $parts): array {
     $out = []; $img = fn(string $jpg) => ['type' => 'image_url', 'image_url' => ['url' => 'data:image/jpeg;base64,' . base64_encode($jpg)]];

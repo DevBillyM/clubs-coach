@@ -29,7 +29,7 @@ $add('Storage folder', $w, 'Writable', $live ? 'The web server needs to be able 
 $add('ffmpeg', tool('ffmpeg') && tool('ffprobe'), tool('ffmpeg'), $get('ffmpeg', 'sudo apt install ffmpeg') . '. Or put its full path in FFMPEG in config.php');
 $cli = 1; if ($can) exec(escapeshellarg(php_cli()) . ' -r ' . escapeshellarg('exit(extension_loaded("pdo_mysql")&&extension_loaded("gd")&&extension_loaded("curl")?0:1);'), $o, $cli);
 $add('Background reviews', $cli === 0, php_cli(), 'The command line PHP at ' . php_cli() . " can't run the review.");
-if (AI === 'local') { $up = @file_get_contents(preg_replace('~/v1/.*$~', '/health', LOCAL_URL), false, stream_context_create(['http' => ['timeout' => 3]])); $add('Your own AI model', $up !== false, 'Running at ' . LOCAL_URL, ($mac ? 'Not running. In Terminal' : 'Not running. On the server') . ': bash "' . ROOT . '/models/start.sh"'); }
+if (AI === 'local') { $up = model_status(); $why = $up ? '' : model_missing(); $add('Your own AI model', $why === '', $up === 200 ? 'Running' : ($up ? 'Loading' : 'Starts by itself when a review needs it'), $why); }
 else $add('Gemini key', GEMINI_KEY !== '', 'Added, using ' . GEMINI_MODEL, 'Get a free one at aistudio.google.com/apikey and put it in GEMINI_KEY in config.php');
 $add('Python', (bool)tool('python3'), tool('python3'), 'Optional, for the deeper analysis. ' . $get('python', 'sudo apt install python3'), false);
 $add('YouTube links and live matches', (bool)tool('yt-dlp'), tool('yt-dlp'), 'Optional. ' . $get('yt-dlp', 'sudo apt install pipx && sudo PIPX_BIN_DIR=/usr/local/bin pipx install yt-dlp'), false);
