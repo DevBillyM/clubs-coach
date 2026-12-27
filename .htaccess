@@ -1,0 +1,4 @@
+Options -Indexes
+<FilesMatch "\.(md|log)$">
+Require all denied
+</FilesMatch>

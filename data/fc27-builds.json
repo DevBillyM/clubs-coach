@@ -1,0 +1,3086 @@
+{
+ "game": "EA SPORTS FC 27",
+ "checked": "2026-12-27",
+ "sources": [
+  "proclubshq.com",
+  "pro11.net"
+ ],
+ "note": "Attributes are [price tier 0 to 3, start, cap]. Prices are [up to this rating, cost per point in each tier].",
+ "prices": [
+  [
+   60,
+   [
+    1,
+    1,
+    1,
+    2
+   ]
+  ],
+  [
+   63,
+   [
+    1,
+    1,
+    2,
+    3
+   ]
+  ],
+  [
+   66,
+   [
+    1,
+    2,
+    3,
+    4
+   ]
+  ],
+  [
+   69,
+   [
+    1,
+    2,
+    3,
+    5
+   ]
+  ],
+  [
+   74,
+   [
+    2,
+    3,
+    4,
+    6
+   ]
+  ],
+  [
+   79,
+   [
+    3,
+    4,
+    6,
+    8
+   ]
+  ],
+  [
+   84,
+   [
+    3,
+    5,
+    7,
+    10
+   ]
+  ],
+  [
+   89,
+   [
+    6,
+    8,
+    11,
+    15
+   ]
+  ],
+  [
+   92,
+   [
+    8,
+    11,
+    15,
+    20
+   ]
+  ],
+  [
+   94,
+   [
+    10,
+    15,
+    20,
+    25
+   ]
+  ],
+  [
+   95,
+   [
+    15,
+    20,
+    25,
+    30
+   ]
+  ],
+  [
+   96,
+   [
+    20,
+    25,
+    30,
+    35
+   ]
+  ],
+  [
+   97,
+   [
+    25,
+    30,
+    35,
+    40
+   ]
+  ],
+  [
+   98,
+   [
+    30,
+    35,
+    40,
+    45
+   ]
+  ],
+  [
+   99,
+   [
+    35,
+    40,
+    45,
+    50
+   ]
+  ]
+ ],
+ "levels": {
+  "1": 100,
+  "2": 109,
+  "3": 118,
+  "4": 127,
+  "5": 146,
+  "6": 156,
+  "7": 166,
+  "8": 176,
+  "9": 186,
+  "10": 224,
+  "11": 237,
+  "12": 250,
+  "13": 263,
+  "14": 276,
+  "15": 301,
+  "16": 314,
+  "17": 327,
+  "18": 340,
+  "19": 353,
+  "20": 397,
+  "21": 416,
+  "22": 435,
+  "23": 454,
+  "24": 473,
+  "25": 511,
+  "26": 536,
+  "27": 561,
+  "28": 586,
+  "29": 611,
+  "30": 674,
+  "31": 699,
+  "32": 724,
+  "33": 749,
+  "34": 774,
+  "35": 812,
+  "36": 837,
+  "37": 862,
+  "38": 887,
+  "39": 912,
+  "40": 962,
+  "41": 987,
+  "42": 1012,
+  "43": 1037,
+  "44": 1062,
+  "45": 1106,
+  "46": 1131,
+  "47": 1156,
+  "48": 1181,
+  "49": 1206,
+  "50": 1269,
+  "51": 1294,
+  "52": 1319,
+  "53": 1344,
+  "54": 1369,
+  "55": 1419,
+  "56": 1444,
+  "57": 1469,
+  "58": 1494,
+  "59": 1519,
+  "60": 1569,
+  "61": 1594,
+  "62": 1619,
+  "63": 1644,
+  "64": 1669,
+  "65": 1719,
+  "66": 1744,
+  "67": 1769,
+  "68": 1794,
+  "69": 1819,
+  "70": 1869
+ },
+ "archetypes": {
+  "Finisher": {
+   "positions": [
+    "ST",
+    "LW",
+    "RW"
+   ],
+   "skill_moves": [
+    5,
+    40
+   ],
+   "weak_foot": [
+    5,
+    85
+   ],
+   "mastery": [
+    "Composure",
+    "Finishing"
+   ],
+   "attributes": {
+    "Agility": [
+     3,
+     72,
+     99
+    ],
+    "Finishing": [
+     2,
+     75,
+     99
+    ],
+    "Shot Power": [
+     2,
+     75,
+     99
+    ],
+    "Dribbling": [
+     3,
+     70,
+     96
+    ],
+    "Sprint Speed": [
+     3,
+     70,
+     95
+    ],
+    "FK Acc.": [
+     1,
+     65,
+     99
+    ],
+    "Long Shots": [
+     2,
+     60,
+     96
+    ],
+    "Acceleration": [
+     3,
+     75,
+     95
+    ],
+    "Composure": [
+     1,
+     75,
+     99
+    ],
+    "Penalties": [
+     1,
+     75,
+     99
+    ],
+    "Att. Position": [
+     1,
+     80,
+     99
+    ],
+    "Balance": [
+     2,
+     75,
+     96
+    ],
+    "Ball Control": [
+     2,
+     75,
+     96
+    ],
+    "Heading Acc.": [
+     2,
+     75,
+     96
+    ],
+    "Short Pass": [
+     3,
+     70,
+     92
+    ],
+    "Reactions": [
+     0,
+     75,
+     99
+    ],
+    "Volleys": [
+     0,
+     75,
+     99
+    ],
+    "Long Pass": [
+     2,
+     50,
+     92
+    ],
+    "Aggression": [
+     1,
+     65,
+     96
+    ],
+    "Crossing": [
+     2,
+     55,
+     92
+    ],
+    "Curve": [
+     1,
+     70,
+     96
+    ],
+    "Vision": [
+     2,
+     65,
+     92
+    ],
+    "Strength": [
+     2,
+     70,
+     92
+    ],
+    "Interceptions": [
+     3,
+     60,
+     85
+    ],
+    "Jumping": [
+     1,
+     65,
+     92
+    ],
+    "Stamina": [
+     1,
+     65,
+     92
+    ],
+    "Def. Aware": [
+     2,
+     55,
+     85
+    ],
+    "Stand Tackle": [
+     3,
+     50,
+     75
+    ],
+    "Slide Tackle": [
+     2,
+     40,
+     75
+    ]
+   },
+   "specs": [
+    [
+     "Finisher+",
+     "Chip Shot+",
+     {
+      "Composure": 92,
+      "Reactions": 90,
+      "Ball Control": 90
+     }
+    ],
+    [
+     "Hunter",
+     "Gamechanger+",
+     {
+      "Curve": 92,
+      "Finishing": 90,
+      "Balance": 90
+     }
+    ],
+    [
+     "Presser",
+     "Relentless+",
+     {
+      "Stamina": 92,
+      "Agility": 90,
+      "Aggression": 90
+     }
+    ]
+   ],
+   "body": [
+    164,
+    190,
+    70,
+    90,
+    177,
+    80
+   ]
+  },
+  "Spark": {
+   "positions": [
+    "LW",
+    "RW",
+    "LM",
+    "RM"
+   ],
+   "skill_moves": [
+    5,
+    40
+   ],
+   "weak_foot": [
+    5,
+    65
+   ],
+   "mastery": [
+    "Crossing",
+    "Dribbling"
+   ],
+   "attributes": {
+    "Acceleration": [
+     3,
+     75,
+     99
+    ],
+    "Finishing": [
+     3,
+     65,
+     96
+    ],
+    "Agility": [
+     2,
+     75,
+     99
+    ],
+    "Crossing": [
+     2,
+     75,
+     99
+    ],
+    "Dribbling": [
+     2,
+     75,
+     99
+    ],
+    "Short Pass": [
+     3,
+     75,
+     96
+    ],
+    "FK Acc.": [
+     1,
+     65,
+     99
+    ],
+    "Penalties": [
+     1,
+     75,
+     99
+    ],
+    "Reactions": [
+     1,
+     75,
+     99
+    ],
+    "Composure": [
+     2,
+     72,
+     96
+    ],
+    "Balance": [
+     2,
+     75,
+     96
+    ],
+    "Ball Control": [
+     2,
+     75,
+     96
+    ],
+    "Sprint Speed": [
+     2,
+     75,
+     95
+    ],
+    "Volleys": [
+     1,
+     72,
+     96
+    ],
+    "Long Pass": [
+     2,
+     65,
+     92
+    ],
+    "Long Shots": [
+     2,
+     65,
+     92
+    ],
+    "Shot Power": [
+     2,
+     65,
+     92
+    ],
+    "Curve": [
+     1,
+     75,
+     96
+    ],
+    "Vision": [
+     1,
+     75,
+     96
+    ],
+    "Interceptions": [
+     3,
+     55,
+     85
+    ],
+    "Att. Position": [
+     1,
+     80,
+     96
+    ],
+    "Strength": [
+     2,
+     65,
+     90
+    ],
+    "Aggression": [
+     1,
+     50,
+     92
+    ],
+    "Stamina": [
+     1,
+     65,
+     92
+    ],
+    "Def. Aware": [
+     2,
+     50,
+     85
+    ],
+    "Heading Acc.": [
+     2,
+     50,
+     85
+    ],
+    "Stand Tackle": [
+     3,
+     55,
+     80
+    ],
+    "Jumping": [
+     1,
+     55,
+     85
+    ],
+    "Slide Tackle": [
+     2,
+     45,
+     75
+    ]
+   },
+   "specs": [
+    [
+     "Joker",
+     "Whipped Pass+",
+     {
+      "Crossing": 92,
+      "Long Pass": 90,
+      "Curve": 90
+     }
+    ],
+    [
+     "Spark+",
+     "Quick Step+",
+     {
+      "Agility": 92,
+      "Acceleration": 90,
+      "Sprint Speed": 90
+     }
+    ],
+    [
+     "Ace",
+     "Chip Shot+",
+     {
+      "Finishing": 92,
+      "Reactions": 90,
+      "Ball Control": 90
+     }
+    ]
+   ],
+   "body": [
+    162,
+    188,
+    60,
+    80,
+    175,
+    70
+   ]
+  },
+  "Magician": {
+   "positions": [
+    "ST",
+    "CAM",
+    "LW",
+    "RW",
+    "LM",
+    "RM"
+   ],
+   "skill_moves": [
+    5,
+    55
+   ],
+   "weak_foot": [
+    5,
+    65
+   ],
+   "mastery": [
+    "Curve",
+    "Acceleration"
+   ],
+   "attributes": {
+    "Agility": [
+     3,
+     72,
+     99
+    ],
+    "Finishing": [
+     3,
+     75,
+     99
+    ],
+    "Balance": [
+     2,
+     75,
+     99
+    ],
+    "Dribbling": [
+     3,
+     75,
+     96
+    ],
+    "Sprint Speed": [
+     3,
+     70,
+     95
+    ],
+    "FK Acc.": [
+     1,
+     65,
+     99
+    ],
+    "Penalties": [
+     1,
+     75,
+     99
+    ],
+    "Reactions": [
+     1,
+     75,
+     99
+    ],
+    "Long Shots": [
+     2,
+     65,
+     96
+    ],
+    "Composure": [
+     2,
+     72,
+     96
+    ],
+    "Short Pass": [
+     2,
+     75,
+     96
+    ],
+    "Vision": [
+     2,
+     75,
+     96
+    ],
+    "Curve": [
+     0,
+     75,
+     99
+    ],
+    "Acceleration": [
+     2,
+     75,
+     95
+    ],
+    "Long Pass": [
+     2,
+     50,
+     92
+    ],
+    "Volleys": [
+     1,
+     72,
+     96
+    ],
+    "Crossing": [
+     2,
+     65,
+     92
+    ],
+    "Ball Control": [
+     1,
+     75,
+     96
+    ],
+    "Shot Power": [
+     2,
+     70,
+     92
+    ],
+    "Att. Position": [
+     1,
+     80,
+     96
+    ],
+    "Strength": [
+     2,
+     65,
+     90
+    ],
+    "Interceptions": [
+     3,
+     50,
+     82
+    ],
+    "Aggression": [
+     1,
+     55,
+     92
+    ],
+    "Stamina": [
+     1,
+     65,
+     92
+    ],
+    "Stand Tackle": [
+     3,
+     40,
+     75
+    ],
+    "Def. Aware": [
+     2,
+     45,
+     82
+    ],
+    "Heading Acc.": [
+     2,
+     65,
+     85
+    ],
+    "Jumping": [
+     1,
+     60,
+     85
+    ],
+    "Slide Tackle": [
+     2,
+     40,
+     75
+    ]
+   },
+   "specs": [
+    [
+     "Magician+",
+     "First Touch+",
+     {
+      "Ball Control": 92,
+      "Acceleration": 90,
+      "Composure": 90
+     }
+    ],
+    [
+     "Hotshot",
+     "Power Shot+",
+     {
+      "Shot Power": 92,
+      "Finishing": 90,
+      "Long Shots": 90
+     }
+    ],
+    [
+     "Invader",
+     "Incisive Pass+",
+     {
+      "Long Pass": 92,
+      "Vision": 90,
+      "Sprint Speed": 90
+     }
+    ]
+   ],
+   "body": [
+    162,
+    188,
+    60,
+    80,
+    175,
+    70
+   ]
+  },
+  "Creator": {
+   "positions": [
+    "CAM",
+    "CM",
+    "LM",
+    "RM"
+   ],
+   "skill_moves": [
+    5,
+    65
+   ],
+   "weak_foot": [
+    5,
+    65
+   ],
+   "mastery": [
+    "FK Acc.",
+    "Vision"
+   ],
+   "attributes": {
+    "Agility": [
+     3,
+     72,
+     99
+    ],
+    "Finishing": [
+     3,
+     65,
+     96
+    ],
+    "Short Pass": [
+     3,
+     75,
+     96
+    ],
+    "Long Shots": [
+     1,
+     72,
+     99
+    ],
+    "FK Acc.": [
+     1,
+     75,
+     99
+    ],
+    "Penalties": [
+     1,
+     75,
+     99
+    ],
+    "Reactions": [
+     1,
+     75,
+     99
+    ],
+    "Vision": [
+     1,
+     75,
+     99
+    ],
+    "Balance": [
+     2,
+     65,
+     96
+    ],
+    "Sprint Speed": [
+     3,
+     65,
+     92
+    ],
+    "Att. Position": [
+     1,
+     80,
+     99
+    ],
+    "Composure": [
+     2,
+     72,
+     96
+    ],
+    "Shot Power": [
+     2,
+     72,
+     96
+    ],
+    "Ball Control": [
+     2,
+     75,
+     96
+    ],
+    "Crossing": [
+     2,
+     75,
+     96
+    ],
+    "Dribbling": [
+     2,
+     75,
+     96
+    ],
+    "Long Pass": [
+     2,
+     75,
+     96
+    ],
+    "Acceleration": [
+     3,
+     70,
+     92
+    ],
+    "Stand Tackle": [
+     3,
+     65,
+     90
+    ],
+    "Curve": [
+     0,
+     75,
+     99
+    ],
+    "Volleys": [
+     1,
+     72,
+     96
+    ],
+    "Strength": [
+     2,
+     65,
+     92
+    ],
+    "Slide Tackle": [
+     2,
+     50,
+     90
+    ],
+    "Interceptions": [
+     3,
+     55,
+     85
+    ],
+    "Aggression": [
+     1,
+     55,
+     92
+    ],
+    "Stamina": [
+     1,
+     65,
+     92
+    ],
+    "Def. Aware": [
+     2,
+     50,
+     85
+    ],
+    "Heading Acc.": [
+     2,
+     50,
+     85
+    ],
+    "Jumping": [
+     1,
+     60,
+     90
+    ]
+   },
+   "specs": [
+    [
+     "Creator+",
+     "Whipped Pass+",
+     {
+      "Vision": 92,
+      "Crossing": 90,
+      "Long Pass": 90
+     }
+    ],
+    [
+     "Architect",
+     "Dead Ball+",
+     {
+      "Crossing": 92,
+      "Shot Power": 90,
+      "FK Acc.": 90
+     }
+    ],
+    [
+     "Sniper",
+     "Power Shot+",
+     {
+      "Shot Power": 92,
+      "Finishing": 90,
+      "Long Shots": 90
+     }
+    ]
+   ],
+   "body": [
+    162,
+    188,
+    65,
+    85,
+    175,
+    75
+   ]
+  },
+  "Maestro": {
+   "positions": [
+    "CM",
+    "CAM",
+    "CDM"
+   ],
+   "skill_moves": [
+    5,
+    65
+   ],
+   "weak_foot": [
+    5,
+    65
+   ],
+   "mastery": [
+    "Reactions",
+    "Ball Control"
+   ],
+   "attributes": {
+    "Dribbling": [
+     3,
+     65,
+     96
+    ],
+    "Finishing": [
+     3,
+     65,
+     96
+    ],
+    "Agility": [
+     2,
+     75,
+     99
+    ],
+    "Composure": [
+     2,
+     75,
+     99
+    ],
+    "Vision": [
+     2,
+     75,
+     99
+    ],
+    "Short Pass": [
+     3,
+     75,
+     96
+    ],
+    "Penalties": [
+     1,
+     70,
+     99
+    ],
+    "Ball Control": [
+     1,
+     75,
+     99
+    ],
+    "FK Acc.": [
+     1,
+     75,
+     99
+    ],
+    "Long Pass": [
+     1,
+     75,
+     99
+    ],
+    "Balance": [
+     2,
+     70,
+     96
+    ],
+    "Long Shots": [
+     2,
+     70,
+     96
+    ],
+    "Shot Power": [
+     2,
+     70,
+     96
+    ],
+    "Reactions": [
+     0,
+     65,
+     99
+    ],
+    "Sprint Speed": [
+     3,
+     65,
+     90
+    ],
+    "Interceptions": [
+     3,
+     75,
+     92
+    ],
+    "Volleys": [
+     1,
+     65,
+     96
+    ],
+    "Acceleration": [
+     3,
+     70,
+     90
+    ],
+    "Curve": [
+     1,
+     70,
+     96
+    ],
+    "Stand Tackle": [
+     3,
+     72,
+     90
+    ],
+    "Strength": [
+     2,
+     65,
+     92
+    ],
+    "Slide Tackle": [
+     2,
+     50,
+     90
+    ],
+    "Att. Position": [
+     1,
+     80,
+     96
+    ],
+    "Def. Aware": [
+     2,
+     65,
+     90
+    ],
+    "Crossing": [
+     2,
+     75,
+     92
+    ],
+    "Aggression": [
+     1,
+     65,
+     92
+    ],
+    "Stamina": [
+     1,
+     65,
+     92
+    ],
+    "Heading Acc.": [
+     2,
+     50,
+     85
+    ],
+    "Jumping": [
+     1,
+     60,
+     90
+    ]
+   },
+   "specs": [
+    [
+     "Heartbeat",
+     "Relentless+",
+     {
+      "Agility": 92,
+      "Stamina": 90,
+      "Aggression": 90
+     }
+    ],
+    [
+     "Crasher",
+     "First Touch+",
+     {
+      "Composure": 92,
+      "Ball Control": 90,
+      "Finishing": 90
+     }
+    ],
+    [
+     "Maestro+",
+     "Technical+",
+     {
+      "Vision": 92,
+      "Balance": 90,
+      "Dribbling": 90
+     }
+    ]
+   ],
+   "body": [
+    162,
+    188,
+    65,
+    85,
+    175,
+    75
+   ]
+  },
+  "Recycler": {
+   "positions": [
+    "CDM",
+    "CM",
+    "CB"
+   ],
+   "skill_moves": [
+    4,
+    23
+   ],
+   "weak_foot": [
+    5,
+    65
+   ],
+   "mastery": [
+    "Def. Aware",
+    "Short Pass"
+   ],
+   "attributes": {
+    "Composure": [
+     2,
+     72,
+     99
+    ],
+    "Interceptions": [
+     2,
+     75,
+     99
+    ],
+    "FK Acc.": [
+     1,
+     50,
+     99
+    ],
+    "Stand Tackle": [
+     3,
+     75,
+     96
+    ],
+    "Reactions": [
+     1,
+     65,
+     99
+    ],
+    "Def. Aware": [
+     1,
+     75,
+     99
+    ],
+    "Ball Control": [
+     2,
+     65,
+     96
+    ],
+    "Long Shots": [
+     2,
+     65,
+     96
+    ],
+    "Short Pass": [
+     2,
+     70,
+     96
+    ],
+    "Shot Power": [
+     2,
+     70,
+     96
+    ],
+    "Dribbling": [
+     3,
+     65,
+     92
+    ],
+    "Finishing": [
+     3,
+     55,
+     90
+    ],
+    "Agility": [
+     3,
+     68,
+     92
+    ],
+    "Long Pass": [
+     2,
+     75,
+     96
+    ],
+    "Vision": [
+     2,
+     75,
+     96
+    ],
+    "Acceleration": [
+     3,
+     70,
+     90
+    ],
+    "Sprint Speed": [
+     3,
+     70,
+     90
+    ],
+    "Stamina": [
+     1,
+     72,
+     96
+    ],
+    "Strength": [
+     1,
+     72,
+     96
+    ],
+    "Crossing": [
+     2,
+     65,
+     92
+    ],
+    "Aggression": [
+     1,
+     75,
+     96
+    ],
+    "Heading Acc.": [
+     2,
+     60,
+     90
+    ],
+    "Balance": [
+     2,
+     75,
+     92
+    ],
+    "Slide Tackle": [
+     2,
+     75,
+     92
+    ],
+    "Penalties": [
+     1,
+     65,
+     92
+    ],
+    "Curve": [
+     1,
+     65,
+     90
+    ],
+    "Jumping": [
+     1,
+     65,
+     90
+    ],
+    "Volleys": [
+     1,
+     65,
+     90
+    ],
+    "Att. Position": [
+     1,
+     70,
+     90
+    ]
+   },
+   "specs": [
+    [
+     "Recycler+",
+     "Pinged Pass+",
+     {
+      "Short Pass": 92,
+      "Long Pass": 90,
+      "Strength": 90
+     }
+    ],
+    [
+     "Thief",
+     "Anticipate+",
+     {
+      "Stand Tackle": 92,
+      "Interceptions": 90,
+      "Def. Aware": 90
+     }
+    ],
+    [
+     "Driver",
+     "Enforcer+",
+     {
+      "Balance": 92,
+      "Sprint Speed": 90,
+      "Strength": 90
+     }
+    ]
+   ],
+   "body": [
+    172,
+    192,
+    65,
+    85,
+    182,
+    75
+   ]
+  },
+  "Boss": {
+   "positions": [
+    "CB",
+    "CDM"
+   ],
+   "skill_moves": [
+    3,
+    10
+   ],
+   "weak_foot": [
+    4,
+    55
+   ],
+   "mastery": [
+    "Aggression",
+    "Strength"
+   ],
+   "attributes": {
+    "Slide Tackle": [
+     2,
+     75,
+     99
+    ],
+    "Interceptions": [
+     3,
+     75,
+     96
+    ],
+    "Stand Tackle": [
+     3,
+     75,
+     96
+    ],
+    "Reactions": [
+     1,
+     60,
+     99
+    ],
+    "Heading Acc.": [
+     1,
+     75,
+     99
+    ],
+    "Strength": [
+     1,
+     75,
+     99
+    ],
+    "Shot Power": [
+     2,
+     70,
+     96
+    ],
+    "Short Pass": [
+     3,
+     65,
+     92
+    ],
+    "Def. Aware": [
+     2,
+     75,
+     96
+    ],
+    "Agility": [
+     3,
+     65,
+     90
+    ],
+    "Aggression": [
+     0,
+     75,
+     99
+    ],
+    "Jumping": [
+     0,
+     75,
+     99
+    ],
+    "Dribbling": [
+     3,
+     60,
+     88
+    ],
+    "Acceleration": [
+     3,
+     70,
+     90
+    ],
+    "Sprint Speed": [
+     3,
+     70,
+     90
+    ],
+    "Ball Control": [
+     2,
+     65,
+     92
+    ],
+    "Composure": [
+     2,
+     65,
+     92
+    ],
+    "Crossing": [
+     2,
+     45,
+     90
+    ],
+    "Vision": [
+     2,
+     55,
+     90
+    ],
+    "Long Pass": [
+     2,
+     65,
+     90
+    ],
+    "Finishing": [
+     3,
+     45,
+     82
+    ],
+    "Penalties": [
+     1,
+     65,
+     92
+    ],
+    "FK Acc.": [
+     1,
+     50,
+     90
+    ],
+    "Stamina": [
+     1,
+     70,
+     92
+    ],
+    "Balance": [
+     2,
+     75,
+     90
+    ],
+    "Long Shots": [
+     2,
+     60,
+     85
+    ],
+    "Att. Position": [
+     1,
+     75,
+     90
+    ],
+    "Volleys": [
+     1,
+     60,
+     80
+    ],
+    "Curve": [
+     1,
+     50,
+     75
+    ]
+   },
+   "specs": [
+    [
+     "Boss+",
+     "Slide Tackle+",
+     {
+      "Slide Tackle": 92,
+      "Strength": 90,
+      "Aggression": 90
+     }
+    ],
+    [
+     "Capitano",
+     "Block+",
+     {
+      "Def. Aware": 92,
+      "Agility": 90,
+      "Reactions": 90
+     }
+    ],
+    [
+     "Enforcer",
+     "Press Proven+",
+     {
+      "Composure": 92,
+      "Vision": 90,
+      "Ball Control": 90
+     }
+    ]
+   ],
+   "body": [
+    180,
+    196,
+    80,
+    100,
+    188,
+    90
+   ]
+  },
+  "Marauder": {
+   "positions": [
+    "LB",
+    "RB",
+    "LM",
+    "RM"
+   ],
+   "skill_moves": [
+    5,
+    65
+   ],
+   "weak_foot": [
+    5,
+    65
+   ],
+   "mastery": [
+    "Slide Tackle",
+    "Sprint Speed"
+   ],
+   "attributes": {
+    "Interceptions": [
+     3,
+     70,
+     96
+    ],
+    "Stand Tackle": [
+     3,
+     70,
+     96
+    ],
+    "Agility": [
+     3,
+     70,
+     95
+    ],
+    "Reactions": [
+     1,
+     70,
+     99
+    ],
+    "Acceleration": [
+     3,
+     75,
+     95
+    ],
+    "Crossing": [
+     1,
+     75,
+     99
+    ],
+    "Ball Control": [
+     2,
+     70,
+     96
+    ],
+    "Def. Aware": [
+     2,
+     70,
+     96
+    ],
+    "Short Pass": [
+     3,
+     65,
+     92
+    ],
+    "Finishing": [
+     3,
+     55,
+     90
+    ],
+    "Dribbling": [
+     3,
+     70,
+     92
+    ],
+    "Sprint Speed": [
+     2,
+     75,
+     95
+    ],
+    "Penalties": [
+     1,
+     65,
+     96
+    ],
+    "Volleys": [
+     1,
+     65,
+     96
+    ],
+    "Strength": [
+     2,
+     60,
+     92
+    ],
+    "Vision": [
+     2,
+     60,
+     92
+    ],
+    "Aggression": [
+     1,
+     72,
+     96
+    ],
+    "FK Acc.": [
+     1,
+     60,
+     95
+    ],
+    "Balance": [
+     2,
+     65,
+     92
+    ],
+    "Composure": [
+     2,
+     65,
+     92
+    ],
+    "Long Pass": [
+     2,
+     65,
+     92
+    ],
+    "Shot Power": [
+     2,
+     65,
+     92
+    ],
+    "Curve": [
+     1,
+     75,
+     96
+    ],
+    "Slide Tackle": [
+     1,
+     75,
+     96
+    ],
+    "Long Shots": [
+     2,
+     60,
+     90
+    ],
+    "Heading Acc.": [
+     2,
+     65,
+     90
+    ],
+    "Jumping": [
+     1,
+     60,
+     92
+    ],
+    "Att. Position": [
+     1,
+     65,
+     92
+    ],
+    "Stamina": [
+     0,
+     75,
+     96
+    ]
+   },
+   "specs": [
+    [
+     "Marauder+",
+     "Slide Tackle+",
+     {
+      "Sprint Speed": 92,
+      "Slide Tackle": 90,
+      "Aggression": 90
+     }
+    ],
+    [
+     "Athlete",
+     "Bruiser+",
+     {
+      "Strength": 92,
+      "Def. Aware": 90,
+      "Aggression": 90
+     }
+    ],
+    [
+     "Speedster",
+     "Rapid+",
+     {
+      "Sprint Speed": 92,
+      "Acceleration": 90,
+      "Dribbling": 90
+     }
+    ]
+   ],
+   "body": [
+    168,
+    188,
+    65,
+    85,
+    178,
+    75
+   ]
+  },
+  "Shot Stopper": {
+   "positions": [
+    "GK"
+   ],
+   "skill_moves": [
+    2,
+    5
+   ],
+   "weak_foot": [
+    3,
+    30
+   ],
+   "mastery": [
+    "GK Positioning",
+    "GK Reflexes"
+   ],
+   "attributes": {
+    "GK Kicking": [
+     3,
+     65,
+     99
+    ],
+    "GK Positioning": [
+     3,
+     75,
+     99
+    ],
+    "GK Diving": [
+     2,
+     75,
+     99
+    ],
+    "GK Handling": [
+     2,
+     75,
+     99
+    ],
+    "GK Reflexes": [
+     2,
+     75,
+     99
+    ],
+    "Strength": [
+     2,
+     65,
+     96
+    ],
+    "Agility": [
+     3,
+     50,
+     90
+    ],
+    "Interceptions": [
+     3,
+     65,
+     90
+    ],
+    "Jumping": [
+     1,
+     65,
+     96
+    ],
+    "Short Pass": [
+     2,
+     65,
+     92
+    ],
+    "Vision": [
+     2,
+     65,
+     92
+    ],
+    "Composure": [
+     2,
+     55,
+     90
+    ],
+    "Sprint Speed": [
+     3,
+     55,
+     85
+    ],
+    "Balance": [
+     2,
+     65,
+     90
+    ],
+    "Long Pass": [
+     2,
+     65,
+     90
+    ],
+    "Acceleration": [
+     2,
+     75,
+     92
+    ],
+    "Aggression": [
+     1,
+     65,
+     92
+    ],
+    "Reactions": [
+     0,
+     75,
+     96
+    ],
+    "Stamina": [
+     1,
+     65,
+     90
+    ],
+    "Crossing": [
+     2,
+     40,
+     82
+    ],
+    "Finishing": [
+     3,
+     40,
+     75
+    ],
+    "Stand Tackle": [
+     3,
+     40,
+     75
+    ],
+    "Ball Control": [
+     2,
+     65,
+     85
+    ],
+    "Dribbling": [
+     3,
+     45,
+     75
+    ],
+    "Att. Position": [
+     1,
+     50,
+     85
+    ],
+    "Def. Aware": [
+     2,
+     40,
+     75
+    ],
+    "Heading Acc.": [
+     2,
+     40,
+     75
+    ],
+    "Shot Power": [
+     2,
+     50,
+     75
+    ],
+    "Curve": [
+     1,
+     40,
+     75
+    ],
+    "FK Acc.": [
+     1,
+     40,
+     75
+    ],
+    "Penalties": [
+     1,
+     40,
+     70
+    ],
+    "Slide Tackle": [
+     2,
+     50,
+     70
+    ],
+    "Long Shots": [
+     2,
+     40,
+     60
+    ],
+    "Volleys": [
+     1,
+     40,
+     60
+    ]
+   },
+   "specs": [
+    [
+     "Shot Stopper+",
+     "Cross Claimer+",
+     {
+      "GK Handling": 92,
+      "Jumping": 90,
+      "GK Positioning": 90
+     }
+    ],
+    [
+     "Octopus",
+     "Footwork+",
+     {
+      "GK Diving": 92,
+      "Strength": 90,
+      "GK Positioning": 90
+     }
+    ],
+    [
+     "Spider",
+     "1v1 Close Down+",
+     {
+      "GK Reflexes": 92,
+      "Acceleration": 90,
+      "Agility": 90
+     }
+    ]
+   ],
+   "body": [
+    179,
+    197,
+    80,
+    100,
+    188,
+    90
+   ]
+  },
+  "Target": {
+   "positions": [
+    "ST"
+   ],
+   "skill_moves": [
+    5,
+    48
+   ],
+   "weak_foot": [
+    5,
+    105
+   ],
+   "mastery": [
+    "Balance",
+    "Jumping"
+   ],
+   "attributes": {
+    "Shot Power": [
+     2,
+     75,
+     99
+    ],
+    "Finishing": [
+     3,
+     72,
+     96
+    ],
+    "Short Pass": [
+     3,
+     75,
+     96
+    ],
+    "FK Acc.": [
+     1,
+     65,
+     99
+    ],
+    "Heading Acc.": [
+     1,
+     75,
+     99
+    ],
+    "Penalties": [
+     1,
+     75,
+     99
+    ],
+    "Reactions": [
+     1,
+     75,
+     99
+    ],
+    "Strength": [
+     1,
+     75,
+     99
+    ],
+    "Long Shots": [
+     2,
+     65,
+     96
+    ],
+    "Sprint Speed": [
+     3,
+     65,
+     92
+    ],
+    "Composure": [
+     2,
+     72,
+     96
+    ],
+    "Agility": [
+     3,
+     70,
+     92
+    ],
+    "Dribbling": [
+     3,
+     70,
+     92
+    ],
+    "Long Pass": [
+     2,
+     50,
+     92
+    ],
+    "Acceleration": [
+     3,
+     70,
+     90
+    ],
+    "Volleys": [
+     1,
+     72,
+     96
+    ],
+    "Vision": [
+     2,
+     65,
+     92
+    ],
+    "Crossing": [
+     2,
+     50,
+     90
+    ],
+    "Ball Control": [
+     2,
+     70,
+     92
+    ],
+    "Att. Position": [
+     1,
+     80,
+     96
+    ],
+    "Interceptions": [
+     3,
+     50,
+     82
+    ],
+    "Stamina": [
+     1,
+     60,
+     92
+    ],
+    "Aggression": [
+     1,
+     65,
+     92
+    ],
+    "Jumping": [
+     0,
+     75,
+     96
+    ],
+    "Curve": [
+     1,
+     55,
+     90
+    ],
+    "Balance": [
+     1,
+     75,
+     92
+    ],
+    "Def. Aware": [
+     2,
+     50,
+     82
+    ],
+    "Stand Tackle": [
+     3,
+     45,
+     75
+    ],
+    "Slide Tackle": [
+     2,
+     40,
+     75
+    ]
+   },
+   "specs": [
+    [
+     "Target+",
+     "Acrobatic+",
+     {
+      "Jumping": 92,
+      "Agility": 90,
+      "Volleys": 90
+     }
+    ],
+    [
+     "Runner",
+     "Rapid+",
+     {
+      "Sprint Speed": 92,
+      "Strength": 90,
+      "Aggression": 90
+     }
+    ],
+    [
+     "Roamer",
+     "Incisive Pass+",
+     {
+      "Short Pass": 92,
+      "Vision": 90,
+      "Long Pass": 90
+     }
+    ]
+   ],
+   "body": [
+    177,
+    195,
+    80,
+    100,
+    186,
+    90
+   ]
+  },
+  "Disruptor": {
+   "positions": [
+    "CDM",
+    "CM"
+   ],
+   "skill_moves": [
+    4,
+    30
+   ],
+   "weak_foot": [
+    5,
+    85
+   ],
+   "mastery": [
+    "Stamina",
+    "Interceptions"
+   ],
+   "attributes": {
+    "Short Pass": [
+     3,
+     75,
+     96
+    ],
+    "Reactions": [
+     1,
+     70,
+     99
+    ],
+    "Crossing": [
+     2,
+     65,
+     96
+    ],
+    "Dribbling": [
+     3,
+     65,
+     92
+    ],
+    "Finishing": [
+     3,
+     50,
+     90
+    ],
+    "Agility": [
+     3,
+     68,
+     92
+    ],
+    "Balance": [
+     2,
+     75,
+     96
+    ],
+    "Strength": [
+     2,
+     75,
+     96
+    ],
+    "Sprint Speed": [
+     3,
+     70,
+     92
+    ],
+    "Stamina": [
+     0,
+     75,
+     99
+    ],
+    "Interceptions": [
+     3,
+     75,
+     92
+    ],
+    "FK Acc.": [
+     1,
+     50,
+     95
+    ],
+    "Ball Control": [
+     2,
+     65,
+     92
+    ],
+    "Composure": [
+     2,
+     70,
+     92
+    ],
+    "Def. Aware": [
+     2,
+     70,
+     92
+    ],
+    "Long Pass": [
+     2,
+     70,
+     92
+    ],
+    "Shot Power": [
+     2,
+     70,
+     92
+    ],
+    "Stand Tackle": [
+     2,
+     70,
+     92
+    ],
+    "Heading Acc.": [
+     2,
+     65,
+     90
+    ],
+    "Vision": [
+     2,
+     65,
+     90
+    ],
+    "Acceleration": [
+     2,
+     75,
+     92
+    ],
+    "Slide Tackle": [
+     2,
+     75,
+     92
+    ],
+    "Aggression": [
+     0,
+     70,
+     96
+    ],
+    "Jumping": [
+     1,
+     65,
+     92
+    ],
+    "Penalties": [
+     1,
+     65,
+     92
+    ],
+    "Curve": [
+     1,
+     65,
+     90
+    ],
+    "Volleys": [
+     1,
+     65,
+     90
+    ],
+    "Att. Position": [
+     1,
+     70,
+     90
+    ],
+    "Long Shots": [
+     2,
+     65,
+     85
+    ]
+   },
+   "specs": [
+    [
+     "Disruptor+",
+     "Intercept+",
+     {
+      "Interceptions": 92,
+      "Balance": 90,
+      "Reactions": 90
+     }
+    ],
+    [
+     "Destroyer",
+     "Slide Tackle+",
+     {
+      "Strength": 92,
+      "Sprint Speed": 90,
+      "Slide Tackle": 90
+     }
+    ],
+    [
+     "Anchor",
+     "Bruiser+",
+     {
+      "Short Pass": 92,
+      "Ball Control": 90,
+      "Dribbling": 90
+     }
+    ]
+   ],
+   "body": [
+    168,
+    188,
+    65,
+    85,
+    178,
+    75
+   ]
+  },
+  "Progressor": {
+   "positions": [
+    "CB",
+    "LB",
+    "RB"
+   ],
+   "skill_moves": [
+    4,
+    30
+   ],
+   "weak_foot": [
+    4,
+    25
+   ],
+   "mastery": [
+    "Long Pass",
+    "Stand Tackle"
+   ],
+   "attributes": {
+    "Stand Tackle": [
+     3,
+     75,
+     99
+    ],
+    "Interceptions": [
+     3,
+     75,
+     96
+    ],
+    "Short Pass": [
+     3,
+     75,
+     96
+    ],
+    "Reactions": [
+     1,
+     65,
+     99
+    ],
+    "Def. Aware": [
+     1,
+     75,
+     99
+    ],
+    "Jumping": [
+     1,
+     75,
+     99
+    ],
+    "Strength": [
+     2,
+     70,
+     96
+    ],
+    "Dribbling": [
+     3,
+     65,
+     92
+    ],
+    "Heading Acc.": [
+     2,
+     75,
+     96
+    ],
+    "Slide Tackle": [
+     2,
+     75,
+     96
+    ],
+    "Acceleration": [
+     3,
+     70,
+     92
+    ],
+    "Agility": [
+     3,
+     70,
+     92
+    ],
+    "Sprint Speed": [
+     3,
+     72,
+     92
+    ],
+    "Crossing": [
+     2,
+     50,
+     92
+    ],
+    "Aggression": [
+     1,
+     65,
+     96
+    ],
+    "Ball Control": [
+     1,
+     70,
+     96
+    ],
+    "Shot Power": [
+     2,
+     65,
+     92
+    ],
+    "Finishing": [
+     3,
+     50,
+     85
+    ],
+    "Composure": [
+     1,
+     75,
+     96
+    ],
+    "Long Pass": [
+     1,
+     75,
+     96
+    ],
+    "Balance": [
+     2,
+     70,
+     92
+    ],
+    "Vision": [
+     2,
+     75,
+     92
+    ],
+    "FK Acc.": [
+     1,
+     45,
+     90
+    ],
+    "Penalties": [
+     1,
+     65,
+     92
+    ],
+    "Stamina": [
+     1,
+     65,
+     92
+    ],
+    "Long Shots": [
+     2,
+     50,
+     85
+    ],
+    "Att. Position": [
+     1,
+     70,
+     90
+    ],
+    "Curve": [
+     1,
+     50,
+     85
+    ],
+    "Volleys": [
+     1,
+     50,
+     75
+    ]
+   },
+   "specs": [
+    [
+     "Progressor+",
+     "Jockey+",
+     {
+      "Stand Tackle": 92,
+      "Long Pass": 90,
+      "Def. Aware": 90
+     }
+    ],
+    [
+     "Pioneer",
+     "Pinged Pass+",
+     {
+      "Dribbling": 92,
+      "Short Pass": 90,
+      "Long Pass": 90
+     }
+    ],
+    [
+     "Janitor",
+     "Quick Step+",
+     {
+      "Acceleration": 92,
+      "Sprint Speed": 90,
+      "Slide Tackle": 90
+     }
+    ]
+   ],
+   "body": [
+    177,
+    195,
+    75,
+    95,
+    186,
+    85
+   ]
+  },
+  "Sweeper Keeper": {
+   "positions": [
+    "GK"
+   ],
+   "skill_moves": [
+    3,
+    15
+   ],
+   "weak_foot": [
+    4,
+    48
+   ],
+   "mastery": [
+    "GK Handling",
+    "GK Diving"
+   ],
+   "attributes": {
+    "GK Handling": [
+     3,
+     65,
+     99
+    ],
+    "GK Reflexes": [
+     3,
+     75,
+     99
+    ],
+    "GK Diving": [
+     2,
+     75,
+     99
+    ],
+    "GK Kicking": [
+     2,
+     75,
+     99
+    ],
+    "GK Positioning": [
+     2,
+     75,
+     99
+    ],
+    "Interceptions": [
+     3,
+     75,
+     96
+    ],
+    "Short Pass": [
+     3,
+     50,
+     92
+    ],
+    "Jumping": [
+     1,
+     75,
+     99
+    ],
+    "Vision": [
+     1,
+     75,
+     99
+    ],
+    "Strength": [
+     2,
+     70,
+     96
+    ],
+    "Agility": [
+     3,
+     65,
+     90
+    ],
+    "Acceleration": [
+     3,
+     75,
+     92
+    ],
+    "Sprint Speed": [
+     3,
+     65,
+     88
+    ],
+    "Stand Tackle": [
+     3,
+     50,
+     85
+    ],
+    "Aggression": [
+     1,
+     75,
+     96
+    ],
+    "Long Pass": [
+     1,
+     75,
+     96
+    ],
+    "Reactions": [
+     1,
+     75,
+     96
+    ],
+    "Heading Acc.": [
+     2,
+     65,
+     90
+    ],
+    "Slide Tackle": [
+     2,
+     65,
+     90
+    ],
+    "Composure": [
+     2,
+     75,
+     92
+    ],
+    "Dribbling": [
+     3,
+     65,
+     85
+    ],
+    "Balance": [
+     2,
+     70,
+     90
+    ],
+    "Crossing": [
+     2,
+     40,
+     85
+    ],
+    "Ball Control": [
+     1,
+     65,
+     90
+    ],
+    "Finishing": [
+     3,
+     40,
+     75
+    ],
+    "Stamina": [
+     1,
+     75,
+     92
+    ],
+    "Att. Position": [
+     1,
+     50,
+     85
+    ],
+    "Def. Aware": [
+     2,
+     40,
+     75
+    ],
+    "Penalties": [
+     1,
+     55,
+     80
+    ],
+    "Shot Power": [
+     2,
+     50,
+     75
+    ],
+    "Curve": [
+     1,
+     40,
+     75
+    ],
+    "FK Acc.": [
+     1,
+     40,
+     75
+    ],
+    "Volleys": [
+     1,
+     40,
+     60
+    ],
+    "Long Shots": [
+     2,
+     45,
+     60
+    ]
+   },
+   "specs": [
+    [
+     "Sweeper Keeper+",
+     "Far Throw+",
+     {
+      "GK Diving": 92,
+      "Vision": 90,
+      "GK Kicking": 90
+     }
+    ],
+    [
+     "Launcher",
+     "Long Ball Pass+",
+     {
+      "GK Kicking": 92,
+      "Long Pass": 90,
+      "GK Reflexes": 90
+     }
+    ],
+    [
+     "Extra",
+     "Press Proven+",
+     {
+      "GK Positioning": 92,
+      "Short Pass": 90,
+      "Composure": 90
+     }
+    ]
+   ],
+   "body": [
+    184,
+    200,
+    80,
+    100,
+    192,
+    90
+   ]
+  }
+ },
+ "playstyles": {
+  "Acrobatic": {
+   "Agility": 80,
+   "Reactions": 80,
+   "Volleys": 75
+  },
+  "Chip Shot": {
+   "Reactions": 75,
+   "Composure": 80,
+   "Ball Control": 80
+  },
+  "Dead Ball": {
+   "Crossing": 80,
+   "FK Acc.": 75,
+   "Shot Power": 80
+  },
+  "Finesse Shot": {
+   "Vision": 80,
+   "Finishing": 75,
+   "Curve": 80
+  },
+  "Gamechanger": {
+   "Composure": 80,
+   "Finishing": 75,
+   "Curve": 80
+  },
+  "Low Driven Shot": {
+   "Composure": 80,
+   "Finishing": 75,
+   "Shot Power": 80
+  },
+  "Power Shot": {
+   "Finishing": 80,
+   "Shot Power": 75,
+   "Long Shots": 80
+  },
+  "Precision Header": {
+   "Jumping": 80,
+   "Aggression": 80,
+   "Heading Acc.": 75
+  },
+  "Incisive Pass": {
+   "Vision": 75,
+   "Long Pass": 80,
+   "Curve": 80
+  },
+  "Inventive": {
+   "Composure": 80,
+   "Long Pass": 75,
+   "Curve": 80
+  },
+  "Long Ball Pass": {
+   "Vision": 85,
+   "Long Pass": 80
+  },
+  "Pinged Pass": {
+   "Long Pass": 85,
+   "Short Pass": 80
+  },
+  "Tiki Taka": {
+   "Reactions": 80,
+   "Ball Control": 80,
+   "Short Pass": 75
+  },
+  "Whipped Pass": {
+   "Crossing": 80,
+   "Long Pass": 75
+  },
+  "Aerial Fortress": {
+   "Jumping": 75,
+   "Heading Acc.": 75
+  },
+  "Anticipate": {
+   "Balance": 80,
+   "Def. Aware": 75,
+   "Stand Tackle": 80
+  },
+  "Block": {
+   "Agility": 80,
+   "Strength": 75,
+   "Reactions": 80
+  },
+  "Intercept": {
+   "Aggression": 80,
+   "Interceptions": 80
+  },
+  "Jockey": {
+   "Agility": 75,
+   "Def. Aware": 80,
+   "Stand Tackle": 80
+  },
+  "Slide Tackle": {
+   "Aggression": 80,
+   "Slide Tackle": 75
+  },
+  "First Touch": {
+   "Composure": 80,
+   "Ball Control": 75
+  },
+  "Press Proven": {
+   "Strength": 75,
+   "Composure": 80,
+   "Ball Control": 80
+  },
+  "Rapid": {
+   "Acceleration": 75,
+   "Sprint Speed": 80,
+   "Dribbling": 80
+  },
+  "Technical": {
+   "Balance": 80,
+   "Ball Control": 75,
+   "Dribbling": 80
+  },
+  "Trickster": {
+   "Acceleration": 80,
+   "Agility": 75,
+   "Dribbling": 80
+  },
+  "Bruiser": {
+   "Strength": 75,
+   "Aggression": 80,
+   "Def. Aware": 80
+  },
+  "Enforcer": {
+   "Balance": 80,
+   "Strength": 75,
+   "Ball Control": 80
+  },
+  "Long Throw": {
+   "Strength": 80,
+   "Vision": 75
+  },
+  "Quick Step": {
+   "Acceleration": 75,
+   "Sprint Speed": 80,
+   "Stamina": 80
+  },
+  "Relentless": {
+   "Agility": 80,
+   "Stamina": 80
+  },
+  "1v1 Close Down": {
+   "Acceleration": 80,
+   "Agility": 75,
+   "Aggression": 80
+  },
+  "Cross Claimer": {
+   "Jumping": 80,
+   "Strength": 80,
+   "GK Positioning": 75
+  },
+  "Deflector": {
+   "Strength": 75,
+   "GK Diving": 80,
+   "GK Reflexes": 75
+  },
+  "Far Reach": {
+   "Agility": 80,
+   "Reactions": 80,
+   "GK Diving": 75
+  },
+  "Far Throw": {
+   "Vision": 75,
+   "Long Pass": 75,
+   "GK Kicking": 80
+  },
+  "Footwork": {
+   "Agility": 80,
+   "Balance": 80,
+   "GK Reflexes": 75
+  }
+ },
+ "playstyle_slots": [
+  5,
+  15,
+  40,
+  55
+ ]
+}

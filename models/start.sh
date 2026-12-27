@@ -1,0 +1,15 @@
+#!/bin/bash
+# Starts your own AI model for Clubs Coach. Only this computer can reach it. Stop it with Ctrl+C.
+cd "$(dirname "$0")" || exit 1
+command -v llama-server >/dev/null || { echo "llama.cpp is missing. On a Mac: brew install llama.cpp"; exit 1; }
+model=""; eyes=""
+for f in *.gguf; do
+  [ -f "$f" ] || continue
+  case "$f" in
+    mmproj*) [ -n "$eyes" ] && { echo "Keep only one mmproj file in $(pwd)"; exit 1; }; eyes="$f" ;;
+    *) [ -n "$model" ] && { echo "Keep only one model in $(pwd)"; exit 1; }; model="$f" ;;
+  esac
+done
+[ -n "$model" ] && [ -n "$eyes" ] || { echo "Put the model .gguf and its mmproj .gguf in $(pwd)"; exit 1; }
+echo "Starting $model"
+exec llama-server -m "$model" --mmproj "$eyes" --host 127.0.0.1 --port 8080 -c 40960 -np 1 -ngl 99

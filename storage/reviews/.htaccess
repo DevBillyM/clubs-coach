@@ -1,0 +1,5 @@
+Options -Indexes
+Require all denied
+<FilesMatch "\.(jpg|mp4)$">
+Require all granted
+</FilesMatch>

@@ -1,0 +1,10 @@
+config.php
+models/*.gguf
+storage/**
+!storage/
+!storage/reviews/
+!storage/uploads/
+!storage/**/.htaccess
+!storage/**/.keep
+__pycache__/
+.DS_Store
