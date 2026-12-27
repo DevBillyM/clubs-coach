@@ -9,6 +9,7 @@ define('UPLOADS', ROOT . '/storage/uploads');
 
 const SCHEMA = 3;
 defined('LIVE_SECONDS') || define('LIVE_SECONDS', 60); // length of each piece of a live stream sent to Gemini
+defined('SETUP_KEY') || define('SETUP_KEY', '');       // opens setup.php on a live site
 defined('AI') || define('AI', 'gemini');               // gemini or local
 defined('LOCAL_URL') || define('LOCAL_URL', 'http://127.0.0.1:8080/v1/chat/completions');
 defined('LOCAL_FPS') || define('LOCAL_FPS', 1);        // stills a second your own model looks at
@@ -188,4 +189,7 @@ function delete_review(array $r): void {
     if (is_token($r['token'])) delete_dir(STORE . '/' . $r['token']);
     if ($r['video'] !== '') @unlink(UPLOADS . '/' . basename($r['video']));
 }
-function is_local(): bool { return in_array($_SERVER['REMOTE_ADDR'] ?? '', ['127.0.0.1', '::1'], true); }
+function is_local(): bool { // someone at this computer, not a visitor coming through a proxy or tunnel
+    return in_array($_SERVER['REMOTE_ADDR'] ?? '', ['127.0.0.1', '::1'], true) && !isset($_SERVER['HTTP_X_FORWARDED_FOR']) && !isset($_SERVER['HTTP_CF_CONNECTING_IP'])
+        && preg_match('/^(localhost|127\.0\.0\.1|\[::1\])(:\d+)?$/', $_SERVER['HTTP_HOST'] ?? '') === 1;
+}

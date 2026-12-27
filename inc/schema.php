@@ -1,7 +1,7 @@
 <?php
 // Runs once on a new database, and again after an update. Safe to repeat.
-$pdo->exec('CREATE DATABASE IF NOT EXISTS `' . DB_NAME . '` CHARACTER SET utf8mb4');
-$pdo->exec('USE `' . DB_NAME . '`');
+try { $pdo->exec('USE `' . DB_NAME . '`'); } // web hosts make the database for you and won't let us
+catch (PDOException) { $pdo->exec('CREATE DATABASE `' . DB_NAME . '` CHARACTER SET utf8mb4'); $pdo->exec('USE `' . DB_NAME . '`'); }
 $pdo->exec("CREATE TABLE IF NOT EXISTS reviews (
     id INT AUTO_INCREMENT PRIMARY KEY, token CHAR(32) NOT NULL UNIQUE, parent_id INT NULL,
     title VARCHAR(120) NOT NULL, kit VARCHAR(60) NOT NULL DEFAULT '', email VARCHAR(1000) NOT NULL DEFAULT '',

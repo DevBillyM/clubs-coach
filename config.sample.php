@@ -33,5 +33,8 @@ const SCAN_FPS      = 4;    // frames a second Gemini looks at
 // Public address of this folder once it is online, e.g. https://example.com/clubs-coach (empty = detect)
 const APP_URL = '';
 
+// Opens setup.php on the live site. Make one up, 12 characters or more. Your own computer doesn't need it
+const SETUP_KEY = '';
+
 // Leave empty to find ffmpeg automatically, or put the full path here
 const FFMPEG = '';

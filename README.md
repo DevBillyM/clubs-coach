@@ -132,6 +132,16 @@ Anyone can delete a match from the squad page, or their own account. The last pe
 1. **Your Mac plus a tunnel** (free). Something like Cloudflare Tunnel gives your Mac a web address. It only works while the Mac is on.
 2. **A small server.** It needs PHP 8.1 or newer, `exec` switched on, ffmpeg and yt-dlp. Most basic shared hosting blocks these, so it has to be a VPS.
 
+### The live site
+
+GitHub holds the code. These never go to GitHub, so they have to be made on the server once:
+
+1. `config.php`: copy `config.sample.php`, then fill in the database lines, `APP_URL` (the https address), `SETUP_KEY` (make one up, 12 characters or more) and either the Gemini key or `AI = 'local'`.
+2. The AI model files in `models/`, only if you run your own.
+3. Open `setup.php` on the live site, type the setup key, and fix anything marked Needed.
+
+Updating the site from GitHub leaves `config.php`, the model and saved reviews alone, as long as it's a normal pull and not a wipe and re-upload.
+
 Either way, first: set `APP_URL`, give MySQL a real password, use https and check `.htaccess` files are working (`inc/app.php` must show Forbidden).
 
 ## Known limits
