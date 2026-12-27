@@ -11,7 +11,7 @@ const COACH = "You are a football scout and data analyst reviewing EA SPORTS FC 
 class LimitReached extends RuntimeException { }
 
 function ask_ai(array $parts, callable $waiting, float $temp = 0.2): array {
-    return AI === 'local' ? local_model($parts, $waiting, $temp) : gemini($parts, $waiting, $temp);
+    return AI === 'local' ? local_model($parts, $waiting, $temp) : gemini($parts, $waiting);
 }
 function read_json(string $text): ?array {
     $text = preg_replace(['~^.*</think>~s', '/^```(?:json)?|```$/m'], '', trim($text));
@@ -79,10 +79,10 @@ function local_parts(array $parts): array {
     return $out;
 }
 
-function gemini(array $parts, callable $waiting, float $temp = 0.2): array {
+function gemini(array $parts, callable $waiting): array { // Gemini 3.6 and newer no longer take a temperature
     $body = ['systemInstruction' => ['parts' => [['text' => COACH]]],
         'contents' => [['role' => 'user', 'parts' => $parts]],
-        'generationConfig' => ['temperature' => $temp, 'responseMimeType' => 'application/json']];
+        'generationConfig' => ['responseMimeType' => 'application/json']];
     $lastError = '';
     for ($attempt = 1; $attempt <= 6; $attempt++) {
         $ch = curl_init(GEMINI_URL . GEMINI_MODEL . ':generateContent');

@@ -7,7 +7,7 @@ const LOCAL_URL = 'http://127.0.0.1:8199/v1/chat/completions';
 
 // Gemini (free key from https://aistudio.google.com/apikey)
 const GEMINI_KEY   = '';
-const GEMINI_MODEL = 'gemini-3.5-flash';
+const GEMINI_MODEL = 'gemini-3.6-flash';
 const GEMINI_URL   = 'https://generativelanguage.googleapis.com/v1beta/models/';
 
 // Database (created automatically on first load)
