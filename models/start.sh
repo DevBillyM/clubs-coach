@@ -1,7 +1,9 @@
 #!/bin/bash
 # The site runs this by itself when a review needs the model. Only this computer can reach it.
 PATH=/opt/homebrew/bin:/usr/local/bin:$PATH
-cd "$(dirname "$0")" || exit 1
+# A Mac uses models/local, a server uses models/live.
+[ "$(uname)" = Darwin ] && folder=local || folder=live
+cd "$(dirname "$0")/$folder" || exit 1
 command -v llama-server >/dev/null || { echo "llama.cpp is missing. On a Mac: brew install llama.cpp"; exit 1; }
 model=""; eyes=""
 for f in *.gguf; do

@@ -21,7 +21,7 @@ ok('reads fenced and thinking answers', read_json("<think>{hm}</think>```json\n{
 $im = imagecreatetruecolor(1280, 720); ob_start(); imagejpeg($im); $l = local_parts([['inlineData' => ['mimeType' => 'image/jpeg', 'data' => base64_encode(ob_get_clean())]], ['text' => 'hi']]);
 ok('own model gets smaller pictures', count($l) === 2 && imagesx(imagecreatefromstring(base64_decode(substr($l[0]['image_url']['url'], 23)))) === 768 && $l[1]['text'] === 'hi');
 
-ok('only starts a model on this computer', str_contains(LOCAL_URL, '127.0.0.1') && (!tool('llama-server') || count(glob(ROOT . '/models/*.gguf')) === 2 || model_missing() !== ''));
+ok('only starts a model on this computer', str_contains(LOCAL_URL, '127.0.0.1') && (!tool('llama-server') || count(glob(ROOT . '/' . MODEL_DIR . '/*.gguf')) === 2 || model_missing() !== ''));
 
 // Stats
 $all = []; foreach (['kept', 'kept', 'lost', 'unknown'] as $i => $o) $all[] = clean_event($e(['outcome' => $o, 't' => $i * 10, 'opponents_close' => 2, 'direction' => 'forward']), ['Bill', 'Ann'], 0, 60);

@@ -1,5 +1,10 @@
 config.php
-models/*.gguf
+# AI models: far over GitHub's 100MB limit
+*.gguf
+*.gguf.*
+*.crdownload
+*.part
+*.download
 storage/**
 !storage/
 !storage/reviews/

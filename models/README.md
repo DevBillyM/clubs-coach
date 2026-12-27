@@ -1,13 +1,13 @@
 # Run your own AI model
 
-Put two files in this folder, both from the same page. They're ready to use, nothing to extract.
+Two files go in each folder. They're ready to use, nothing to extract. They never go to GitHub, which has a 100MB limit.
 
-| Where | Page | Files |
-|---|---|---|
-| Graphics card server, 24GB | huggingface.co/unsloth/Qwen3.8-27B-GGUF | `Qwen3.8-27B-UD-Q4_K_M.gguf` and `mmproj-F16.gguf` |
-| Mac with 16GB memory or more | huggingface.co/unsloth/Qwen3.5-9B-GGUF | `Qwen3.5-9B-Q4_K_M.gguf` and `mmproj-F16.gguf` |
+| Folder | Used on | Page | Files |
+|---|---|---|---|
+| `models/local/` | Your Mac, 16GB memory or more | huggingface.co/unsloth/Qwen3.5-9B-GGUF | `Qwen3.5-9B-Q4_K_M.gguf` and `mmproj-F16.gguf` |
+| `models/live/` | The live server, 24GB graphics card | huggingface.co/unsloth/Qwen3.8-27B-GGUF | `Qwen3.8-27B-UD-Q4_K_M.gguf` and `mmproj-F16.gguf` |
 
-The two mmproj files share a name but are different, so keep one pair here at a time.
+The site picks the folder itself: a Mac uses `local`, a server uses `live`. Both second files have the same name but are different, so don't mix them up. On a server with no graphics card, put the Mac pair in `live` instead.
 
 1. Install llama.cpp. Mac: `brew install llama.cpp`. Server: github.com/ggml-org/llama.cpp
 2. In `config.php` set `const AI = 'local';` (add the line if it isn't there).
